@@ -9,6 +9,7 @@
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
+    "start": "npm run build && npm run preview"
     "format": "prettier --write ."
   },
   "dependencies": {
